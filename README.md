@@ -2,4 +2,4 @@
 
 Repository per le mappe interattive e gli schemi animati (HTML) del corso **DO432**.
 
-Al momento vuota: il materiale verrà aggiunto qui. Solo file HTML, nessun manuale o materiale ufficiale Red Hat.
+Contenuto: la mappa interattiva (`Mappa/`) e gli schemi animati (`Schemi_animati/`, capitoli 1–6). Solo file HTML, nessun manuale o materiale ufficiale Red Hat.
